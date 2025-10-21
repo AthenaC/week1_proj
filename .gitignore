@@ -1,0 +1,19 @@
+# Virtual environments
+.venv/
+testenv/
+
+# Python / Compiled bytecode 7 caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyc
+.pytext_cache/
+
+# Jupyter / Notebook artifacts
+.ipynb_checkpoints/
+
+# pytest
+.pytest_cache/
+
+# Editor
+.vscode/
